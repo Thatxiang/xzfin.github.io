@@ -193,10 +193,6 @@ header {
 }
 
 #about {
-  position: sticky;
-  top: 49px; /* just below the nav bar */
-  background: var(--bg);
-  z-index: 10;
 }
 
 .content-section {
