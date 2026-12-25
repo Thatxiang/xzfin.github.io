@@ -428,21 +428,16 @@ a.coauthor:hover {
   .sidebar {
     width: 100%;
     position: static;
-    display: flex;
-    gap: 1.25rem;
-    align-items: flex-start;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
   }
   .sidebar-photo {
-    width: 120px;
-    flex-shrink: 0;
-    margin-bottom: 0;
+    width: 200px;
+    margin-bottom: 1rem;
   }
-  .sidebar-info { flex: 1; }
+  .sidebar-info { width: 100%; }
   .topnav-name { display: none; }
   .topnav-links a { padding: 0.2rem 0.6rem; font-size: 0.82rem; }
-}
-
-@media (max-width: 480px) {
-  .sidebar { flex-direction: column; }
-  .sidebar-photo { width: 150px; }
+  .fields-row { justify-content: center; }
 }
