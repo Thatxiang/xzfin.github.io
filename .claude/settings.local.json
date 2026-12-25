@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:www.xiangzheng.info)",
+      "WebFetch(domain:scholar.google.com)",
+      "WebFetch(domain:doi.org)",
+      "WebFetch(domain:papers.ssrn.com)",
+      "WebFetch(domain:www.cambridge.org)",
+      "WebFetch(domain:onlinelibrary.wiley.com)",
+      "WebFetch(domain:www.journals.uchicago.edu)",
+      "WebSearch",
+      "Bash(gh auth:*)",
+      "Bash(git config:*)"
+    ]
+  }
+}
