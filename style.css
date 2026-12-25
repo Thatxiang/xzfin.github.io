@@ -434,8 +434,8 @@ a.coauthor:hover {
     text-align: center;
   }
   .sidebar-photo {
-    width: 200px;
-    margin-bottom: 1rem;
+    width: 220px;
+    margin: 0 auto 1rem auto;
   }
   .sidebar-info { width: 100%; }
   .topnav-name { display: none; }
