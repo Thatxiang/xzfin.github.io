@@ -332,9 +332,12 @@ a.coauthor:hover {
 }
 .coverage-link {
   color: var(--text-light);
+  text-decoration: none;
+}
+.coverage-link:hover {
+  color: var(--text-muted);
   text-decoration: underline;
 }
-.coverage-link:hover { color: var(--text-muted); }
 
 /* R&R badge */
 .status-badge {
