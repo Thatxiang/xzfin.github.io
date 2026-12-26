@@ -66,11 +66,18 @@ header {
   height: 48px;
 }
 
+.topnav-brand {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+}
+
 .topnav-name {
   font-size: 0.95rem;
   font-weight: 700;
   color: var(--primary);
-  letter-spacing: 0.01em;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
 }
 
 .topnav-logo {
