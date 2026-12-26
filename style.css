@@ -256,6 +256,8 @@ header {
   font-size: 0.78rem;
   font-weight: 700;
   letter-spacing: 0.12em;
+  font-variant: small-caps;
+  text-transform: lowercase;
   text-transform: uppercase;
   color: var(--text-muted);
   margin-bottom: 0.75rem;
